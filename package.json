@@ -1,0 +1,9 @@
+{
+  "name": "reading-shower-monorepo",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "lint:frontend": "npm --prefix frontend run lint",
+    "test:python": "pytest api/tests worker/tests"
+  }
+}
